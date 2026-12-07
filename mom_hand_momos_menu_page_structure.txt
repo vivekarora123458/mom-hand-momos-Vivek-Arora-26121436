@@ -1,0 +1,47 @@
+Mom Hand Momos — Menu Page Structure
+=====================================
+
+HEADER
+│
+├── Text brand: Mom Hand Momos
+├── Navigation links
+└── Dark/light mode button
+
+PAGE INTRODUCTION
+│
+├── Heading: Our Momo Menu
+└── Short menu description
+
+MENU IMAGE SECTION
+│
+└── Supplied menu image with descriptive alt text
+
+MENU TABLE SECTION
+│
+├── Steamed Momos
+├── Fried Momos
+├── KFC Momos
+├── Gravy Momos
+├── Tandoori Momos
+├── Afghani Momos
+├── Malai Momos
+├── Manchurian Momos
+├── Chilli Momos
+└── Other listed varieties from the supplied menu
+
+Each table includes:
+├── Momo type
+├── Half price
+└── Full price
+
+PHOTO SECTION
+│
+├── Food photo
+├── Food photo
+└── Food photo
+
+CALL TO ACTION
+│
+└── Contact Us button
+
+FOOTER
